@@ -1,0 +1,8 @@
+@font-face {
+    font-family: MuseoSans;
+    src: url("../fuentes/MuseoSans.otf");
+    src: url("../fuentes/MuseoSans2.woff");
+}
+html {
+    font-family: MuseoSans;
+}

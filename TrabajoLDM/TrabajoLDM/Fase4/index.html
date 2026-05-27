@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/board.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/modalinfo.css">
+    <title>Memorión</title>
+</head>
+<body>
+    
+    <h1>¿Listo para jugar? 😎</h1>
+
+    <main class="board-game">
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo1.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo2.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo3.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo4.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo1.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo2.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo3.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo4.png" alt="Back">
+            </div>
+        </figure>
+        
+    </main>
+    
+    <section>
+            <!-- Trigger/Open The Modal -->
+        <button id="myBtn">Instrucciones: </button>
+
+        <!-- The Modal -->
+        <div id="myModal" class="modal">
+
+        <!-- Modal content -->
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close">&times;</span>
+                <h2>Instrucciones</h2>
+              </div>
+              <div class="modal-body">
+                <p>Para jugar intenta memorizar o adivinar las parejas</p>
+                <p>Puedes activar el modo 2 Jugadores o añadir dificultad</p>
+              </div>
+              <div class="modal-footer">
+                <h3>Hecho por DarkestIowa666 y YisuChrist, los fakin amos del MEDAC</h3>
+              </div>
+        </div>
+
+        </div>
+        <br>
+        <button id="modo">Cambiar Modo 1J-2J</button>
+        <br>
+        <button id="reset">Reset</button>
+        <p>Puntuación del jugador 1: <span id="puntuacion1">0</span></p>
+        <p>Puntuación del jugador 2: <span id="puntuacion2">0</span></p>
+        <br>
+        <p>Turno del Jugador <span id="turno">1</span></p>
+    </section>
+    <script src="./js/script.js"></script>
+    <script src="./js/modalinfo.js"></script>
+
+</body>
+</html>

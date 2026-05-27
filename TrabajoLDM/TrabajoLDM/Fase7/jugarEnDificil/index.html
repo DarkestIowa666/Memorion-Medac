@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/board.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/modalinfo.css">
+    <link rel="stylesheet" href="./css/letras.css">
+    <link rel="stylesheet" href="./css/botoneseinfo.css">
+    <title>Memorión</title>
+</head>
+<body>
+    
+    <h1 id="titulo1">😎 El Memorión de MEDAC 😎</h1>
+    <audio id="sonido-descubrir" src="./sonidos/stars.mp3"></audio>
+    <audio id="sonido-correcto" src="./sonidos/Correct.mp3"></audio>
+    <audio id="sonido-incorrecto" src="./sonidos/Wrong.mp3"></audio>
+    <audio id="sonido-victoria" src="./sonidos/WIN.mp3"></audio>
+    <main class="board-game">
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo1.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo2.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo3.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo4.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo5.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo6.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo7.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo8.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo1.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo2.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo3.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo4.png" alt="Back">
+            </div>
+        </figure>
+        
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo5.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo6.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo7.png" alt="Back">
+            </div>
+        </figure>
+
+        <figure>
+            <img class="back" src="./imagenes/back.png" alt="Back">
+            <div class="searched-image">
+                <img src="./imagenes/memo8.png" alt="Back">
+            </div>
+        </figure>
+
+    </main>
+    
+    <section>
+            <!-- Trigger/Open The Modal -->
+        <button id="myBtn">Guía </button>
+
+        <!-- The Modal -->
+        <div id="myModal" class="modal">
+
+        <!-- Modal content -->
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close">&times;</span>
+                <h2>Instrucciones</h2>
+              </div>
+              <div class="modal-body">
+                <p>Para jugar intenta memorizar o adivinar las parejas</p>
+                <hr>
+                <p>Puedes activar el modo 2 Jugadores o añadir dificultad</p>
+              </div>
+              <div class="modal-footer">
+                <h3>Hecho por DarkestIowa666 el amo del MEDAC</h3>
+              </div>
+        </div>
+
+        </div>
+        <br>
+        <button id="modo">Modo 2 Jugadores</button>
+        <br>
+        <button id="reset">Reset</button>
+        <div class="textos">
+        <p class="texto">Puntuación del jugador 1: <span id="puntuacion1">0</span></p>
+        <p class="texto" id="texto2">Puntuación del jugador 2: <span id="puntuacion2">0</span></p>
+        <p class="texto" id="texto3">Turno del Jugador <span id="turno">1</span></p>
+        </div>
+    </section>
+    <script src="./js/script.js"></script>
+    <script src="./js/modalinfo.js"></script>
+    <footer>
+        <a href="../index.html">Jugar en Fácil</a>
+        <a href="../jugarEnMedio/index.html">Jugar en Medio</a>
+    </footer>
+</body>
+</html>
